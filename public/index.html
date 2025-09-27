@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chat App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <header>Fun Friday Group</header>
+      <main id="messages"></main>
+      <div class="input-area">
+        <input id="username" placeholder="Your name..." />
+        <input id="message" placeholder="Type a message..." />
+        <button id="sendBtn">➤</button>
+      </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
